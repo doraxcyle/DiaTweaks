@@ -1,6 +1,0 @@
-#!/bin/sh
-# make keeps the compiled check in build/, so a repeat run only rebuilds what changed.
-set -eu
-cd "$(dirname "$0")/.."
-make -s build/sidebar-grain
-build/sidebar-grain
